@@ -1,18 +1,18 @@
 {% set name = "pyformlang" %}
-{% set version = "1.0.10" %}
+{% set version = "1.0.13" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pyformlang-{{ version }}.tar.gz
-  sha256: 570b08915220447733753dd0716f537a0d8589aa0f9fa125d7b547872ff1ef6b
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pyformlang-{{ version }}.tar.gz
+  sha256: 8e606ca9dcc78770ef2a085002d18af3943d80d39a3b879b7b6b672a3e30a069
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 1
+  number: 0
 
 requirements:
   host:
